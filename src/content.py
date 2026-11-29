@@ -259,6 +259,16 @@ T.update({
 })
 
 PROJECTS = [
+  {"name": "Betül · Playful", "img": "img/playful.webp", "status": "live", "tone": "accent",
+   "type": {"tr": "Web sitesi", "de": "Website", "en": "Website"},
+   "desc": {
+     "tr": "Bu portfolyonun oyunbaz sürümü: hareketli harfler, dönen kartlar, seviye sistemi ve bir demo sohbet.",
+     "de": "Die verspielte Version dieses Portfolios: bewegliche Buchstaben, Wendekarten, ein Level-System und ein Demo-Chat.",
+     "en": "The playful version of this portfolio: moving letters, flip cards, a level system and a demo chat.",
+   },
+   "links": [
+     ({"tr": "Oyna", "de": "Ausprobieren", "en": "Try it"}, "entwicklerin2.html"),
+   ]},
   {"name": "Digital Wardrobe", "img": "img/wardrobe-3d-open.webp", "status": "live", "tone": "accent",
    "type": {"tr": "Web uygulaması", "de": "Web-App", "en": "Web app"},
    "desc": {
