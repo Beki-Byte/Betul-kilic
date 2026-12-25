@@ -341,7 +341,7 @@ PROJECTS = [{'name': 'Betül · Playful',
                  'Auf Deutsch, Englisch und Türkisch.',
            'en': 'You choose. They buy. Save links from shops or Instagram, share lists, and bought gifts disappear on their own. In '
                  'German, English and Turkish.'},
-  'links': [({'tr': 'Aç', 'de': 'Öffnen', 'en': 'Open'}, 'https://beki-byte.github.io/Wishlist/')]},
+  'links': [({'tr': 'Aç', 'de': 'Öffnen', 'en': 'Open'}, 'https://wishlist-f8d95.web.app')]},
  {'name': 'Flipclock',
   'img': 'img/flipclock.webp',
   'status': 'live',
