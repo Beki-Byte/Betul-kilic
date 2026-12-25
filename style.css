@@ -392,3 +392,4 @@ html[data-tier="low"] .hero__scroll i::after { animation: none; }
   --line: color-mix(in srgb, var(--cream) 18%, transparent);
   color: var(--cream);
 }
+.pl__status--beta { color: #3f7d4a; border-color: color-mix(in srgb, #3f7d4a 40%, transparent); }
