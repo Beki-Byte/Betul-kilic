@@ -111,7 +111,7 @@ def index(lang):
                 else f'<b>{html.escape(pr["name"])}</b>')
         plist += f"""
         <li class="pl__row" data-tone="{pr["tone"]}">
-          <span class="pl__no">0{i + 3}</span>
+          <span class="pl__no">{i + 3:02d}</span>
           <div class="pl__main">
             <h3 class="pl__name">{html.escape(pr["name"])}</h3>
             <p class="pl__desc">{html.escape(pr["desc"][lang])}</p>

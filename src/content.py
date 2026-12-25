@@ -256,47 +256,160 @@ T.update({
   "st_live": {"tr": "Yayında", "de": "Live", "en": "Live"},
   "st_wip": {"tr": "Yapım aşamasında", "de": "Im Bau", "en": "In progress"},
   "st_private": {"tr": "Özel", "de": "Privat", "en": "Private"},
+  "st_beta": {"tr": "Beta", "de": "Beta", "en": "Beta"},
 })
 
-PROJECTS = [
-  {"name": "Digital Wardrobe", "img": "img/wardrobe-3d-open.webp", "status": "live", "tone": "accent",
-   "type": {"tr": "Web uygulaması", "de": "Web-App", "en": "Web app"},
-   "desc": {
-     "tr": "Kıyafetlerini eklersin, uygulama zevkine ve havaya göre kombin önerir. Favori kombinlerini işaretledikçe ya da kendin oluşturup kaydettikçe seni daha iyi tanır.",
-     "de": "Du legst deine Klamotten an, und die App schlägt dir Outfits vor, passend zu deinem Geschmack und zum Wetter. Je mehr Lieblingsoutfits du markierst oder selbst erstellst und speicherst, desto besser lernt sie dich kennen.",
-     "en": "You add your clothes, and the app suggests outfits based on your taste and the weather. The more favourite outfits you mark or create and save yourself, the better it gets to know you.",
-   },
-   "links": [
-     ({"tr": "Uygulama", "de": "App", "en": "App"}, "https://beki-byte.github.io/digital-wardrobe/"),
-     ({"tr": "3D dolap", "de": "3D-Schrank", "en": "3D closet"}, "https://beki-byte.github.io/digital-wardrobe/neu/"),
-     ({"tr": "Y2K", "de": "Y2K", "en": "Y2K"}, "https://beki-byte.github.io/digital-wardrobe/y2k/"),
-   ]},
-  {"name": "The Dinner Society", "img": "img/dinner-society.webp", "status": "wip", "tone": "ink",
-   "type": {"tr": "Yapay zekâ uygulaması", "de": "KI-App", "en": "AI app"},
-   "desc": {
-     "tr": "Yapay zekâyla eksiksiz, her şey dahil bir cinayet gizemi akşam yemeği planlayan uygulama: yazdırılabilir materyaller, menü, kıyafet fikirleri ve daha fazlası.",
-     "de": "Eine App, die mit KI ein komplettes All-inclusive-Krimidinner plant: mit Sachen zum Ausdrucken, Menü, Outfit-Ideen und mehr.",
-     "en": "An app that uses AI to plan a complete all-inclusive murder mystery dinner: printables, menu, outfit ideas and more.",
-   }},
-  {"name": "Mochi Town", "img": "img/mochi-town.webp", "status": "wip", "tone": "sky",
-   "type": {"tr": "Dijital şehir", "de": "Digitale Stadt", "en": "Digital town"},
-   "desc": {
-     "tr": "Arkadaşlarınla buluşup birlikte ders çalışabildiğin dijital bir şehir. E-kitap bağlayıcısıyla kendi kitaplarını da orada okuyabilirsin.",
-     "de": "Eine digitale Stadt, in der man sich mit Freunden trifft und zusammen lernt. Mit dem E-Book-Connector kann man dort auch seine eigenen Bücher lesen.",
-     "en": "A digital town where you meet friends and study together. With the e-book connector, you can also read your own books there.",
-   }},
-  {"name": "Lisan", "status": "private", "tone": "img", "img": "img/lisan.webp",
-   "type": {"tr": "Uygulama", "de": "App", "en": "App"},
-   "desc": {
-     "tr": "Oyun gibi kelime öğrenme uygulaması: kelime öğren, para topla, kendi hayvanını ve odanı süsle. Öğrenme planı, mini oyunlar ve fotoğrafla tarama.",
-     "de": "Vokabeln lernen wie im Spiel: Wörter lernen, Münzen sammeln, das eigene Tier und Zimmer gestalten. Mit Lernplan, Minispielen und Foto-Scan.",
-     "en": "Learning vocabulary like a game: learn words, collect coins, decorate your own pet and room. With a study plan, mini games and photo scanning.",
-   }},
-  {"name": "Niko", "img": "img/niko.webp", "status": "private", "tone": "night",
-   "type": {"tr": "Yapay zekâ · yerel", "de": "KI · lokal", "en": "AI · local"},
-   "desc": {
-     "tr": "Kendine has karakteri olan kişisel yapay zekâ arkadaşım. Tamamen kendi bilgisayarımda çalışıyor; sohbet ve sesli mod var.",
-     "de": "Mein persönlicher KI-Begleiter mit eigenem Charakter. Läuft komplett lokal auf meinem Rechner, mit Chat- und Sprachmodus.",
-     "en": "My personal AI companion with its own character. Runs entirely on my own computer, with chat and voice mode.",
-   }},
-]
+PROJECTS = [{'name': 'Betül · Playful',
+  'img': 'img/playful.webp',
+  'status': 'live',
+  'tone': 'accent',
+  'type': {'tr': 'Web sitesi', 'de': 'Website', 'en': 'Website'},
+  'desc': {'tr': 'Bu portfolyonun oyunbaz sürümü: hareketli harfler, dönen kartlar, seviye sistemi ve bir demo sohbet.',
+           'de': 'Die verspielte Version dieses Portfolios: bewegliche Buchstaben, Wendekarten, ein Level-System und ein Demo-Chat.',
+           'en': 'The playful version of this portfolio: moving letters, flip cards, a level system and a demo chat.'},
+  'links': [({'tr': 'Oyna', 'de': 'Ausprobieren', 'en': 'Try it'}, 'entwicklerin2.html')]},
+ {'name': 'Digital Wardrobe',
+  'img': 'img/wardrobe-3d-open.webp',
+  'status': 'live',
+  'tone': 'accent',
+  'type': {'tr': 'Web uygulaması', 'de': 'Web-App', 'en': 'Web app'},
+  'desc': {'tr': 'Kıyafetlerini eklersin, uygulama zevkine ve havaya göre kombin önerir. Favori kombinlerini işaretledikçe ya da kendin '
+                 'oluşturup kaydettikçe seni daha iyi tanır.',
+           'de': 'Du legst deine Klamotten an, und die App schlägt dir Outfits vor, passend zu deinem Geschmack und zum Wetter. Je mehr '
+                 'Lieblingsoutfits du markierst oder selbst erstellst und speicherst, desto besser lernt sie dich kennen.',
+           'en': 'You add your clothes, and the app suggests outfits based on your taste and the weather. The more favourite outfits you '
+                 'mark or create and save yourself, the better it gets to know you.'},
+  'links': [({'tr': 'Uygulama', 'de': 'App', 'en': 'App'}, 'https://beki-byte.github.io/digital-wardrobe/'),
+            ({'tr': '3D dolap', 'de': '3D-Schrank', 'en': '3D closet'}, 'https://beki-byte.github.io/digital-wardrobe/neu/'),
+            ({'tr': 'Y2K', 'de': 'Y2K', 'en': 'Y2K'}, 'https://beki-byte.github.io/digital-wardrobe/y2k/')]},
+ {'name': 'WobblyIso',
+  'img': 'img/wobblyiso.webp',
+  'status': 'live',
+  'tone': 'ink',
+  'type': {'tr': '3D oyun', 'de': '3D-Spiel', 'en': '3D game'},
+  'desc': {'tr': 'Tarayıcıda oynanan eğlenceli bir 3D fizik macerası: yürü, araba sür, görevleri tamamla, adaları keşfet. Bilgisayarda, '
+                 "Android'de ve iPhone'da kurulum olmadan çalışır.",
+           'de': 'Ein verspieltes 3D-Physik-Abenteuer im Browser: laufen, fahren, Jobs erledigen, Inseln erkunden. Läuft auf PC, Android '
+                 'und iPhone ohne Installation.',
+           'en': 'A playful 3D physics adventure in the browser: walk, drive, do jobs and explore islands. Runs on PC, Android and iPhone '
+                 'without installing anything.'},
+  'links': [({'tr': 'Aç', 'de': 'Öffnen', 'en': 'Open'}, 'https://beki-byte.github.io/wobblyIso/')]},
+ {'name': 'Isocraft',
+  'img': 'img/isocraft.webp',
+  'status': 'live',
+  'tone': 'ink',
+  'type': {'tr': '3D oyun', 'de': '3D-Spiel', 'en': '3D game'},
+  'desc': {'tr': 'Ismail Eymen için doğum günü hediyesi: açık kaynaklı bir blok dünyası projesini karton VR gözlükleri için VR modu, '
+                 'Joy-Con kontrolü, gece-gündüz, hayvanlar ve altın bloklarla yazılmış ismiyle genişlettim.',
+           'de': 'Ein Geburtstagsgeschenk für Ismail Eymen: Ich habe ein Open-Source-Klötzchenwelt-Projekt erweitert, mit VR-Modus für '
+                 'Karton-Brillen, Joy-Con-Steuerung, Tag und Nacht, Tieren und seinem Namen in Goldblöcken.',
+           'en': 'A birthday present for Ismail Eymen: I extended an open-source block world project with a VR mode for cardboard '
+                 'headsets, Joy-Con controls, day and night, animals and his name in gold blocks.'},
+  'links': [({'tr': 'Aç', 'de': 'Öffnen', 'en': 'Open'}, 'https://beki-byte.github.io/isocraft/')]},
+ {'name': 'MOHO · Geo-KA',
+  'img': 'img/moho.webp',
+  'status': 'live',
+  'tone': 'ink',
+  'type': {'tr': 'Öğrenme sitesi', 'de': 'Lernseite', 'en': 'Learning site'},
+  'desc': {'tr': 'Coğrafya sınavım için öğrenme sitesi: dönen 3D Dünya, her konu kendi derinliğinde, 11 alıştırma, kopya kağıdı ve not '
+                 'tahminli deneme sınavı.',
+           'de': 'Lernseite für meine Geo-Klassenarbeit: eine 3D-Erde, jedes Thema liegt in seiner Tiefe, 11 Trainer, Spickzettel und eine '
+                 'Probe-KA mit Notenschätzung.',
+           'en': 'A study site for my geography exam: a 3D Earth, every topic sits at its own depth, 11 trainers, a cheat sheet and a '
+                 'practice test with a grade estimate.'},
+  'links': [({'tr': 'Aç', 'de': 'Öffnen', 'en': 'Open'}, 'https://beki-byte.github.io/KA-lernen/')]},
+ {'name': "Nature's Secrets",
+  'img': 'img/natures-secrets.webp',
+  'status': 'live',
+  'tone': 'ink',
+  'type': {'tr': 'Web sitesi', 'de': 'Website', 'en': 'Website'},
+  'desc': {'tr': 'Etkileşimli bir bitki ve taş kitabı: gerçek fotoğraflarla 49 şifalı bitki, 35 taş, tarifler, toplama takvimi ve canlı '
+                 'hesaplanan bir ay takvimi.',
+           'de': 'Ein interaktives Kräuter- und Steinbuch: 49 Heilkräuter mit echten Fotos, 35 Steine, Rezepte, Sammelkalender und ein '
+                 'live berechneter Mondkalender.',
+           'en': 'An interactive herb and stone book: 49 healing herbs with real photos, 35 stones, recipes, a foraging calendar and a '
+                 'live moon calendar.'},
+  'links': [({'tr': 'Aç', 'de': 'Öffnen', 'en': 'Open'}, 'https://beki-byte.github.io/Natures-secrets/')]},
+ {'name': 'Wishlist',
+  'img': 'img/wishlist.webp',
+  'status': 'live',
+  'tone': 'ink',
+  'type': {'tr': 'Web uygulaması', 'de': 'Web-App', 'en': 'Web app'},
+  'desc': {'tr': "Sen seç, onlar alsın. Mağazalardan ya da Instagram'dan linkleri kaydet, listeleri paylaş; alınan hediyeler kendiliğinden "
+                 'kaybolur. Almanca, İngilizce ve Türkçe.',
+           'de': 'You choose. They buy. Links aus Shops oder Instagram speichern, Listen teilen, und Gekauftes verschwindet von selbst. '
+                 'Auf Deutsch, Englisch und Türkisch.',
+           'en': 'You choose. They buy. Save links from shops or Instagram, share lists, and bought gifts disappear on their own. In '
+                 'German, English and Turkish.'},
+  'links': [({'tr': 'Aç', 'de': 'Öffnen', 'en': 'Open'}, 'https://wishlist-f8d95.web.app')]},
+ {'name': 'Flipclock',
+  'img': 'img/flipclock.webp',
+  'status': 'live',
+  'tone': 'ink',
+  'type': {'tr': 'Web uygulaması', 'de': 'Web-App', 'en': 'Web app'},
+  'desc': {'tr': 'Havalimanı panosu gibi çalışan bir saat, yanında da küçük bir saat kedisi.',
+           'de': 'Eine Klappuhr wie eine Abflugtafel am Flughafen, mit einer kleinen Uhr-Katze.',
+           'en': 'A flip clock styled like an airport departure board, with a little clock cat.'},
+  'links': [({'tr': 'Aç', 'de': 'Öffnen', 'en': 'Open'}, 'https://beki-byte.github.io/Flipclock/')]},
+ {'name': 'Sachkunde-Training',
+  'img': 'img/sachkunde.webp',
+  'status': 'live',
+  'tone': 'ink',
+  'type': {'tr': 'Öğrenme sitesi', 'de': 'Lernseite', 'en': 'Learning site'},
+  'desc': {'tr': 'Ismail için 3. sınıf beslenme konulu öğrenme sitesi: çocuklara uygun açıklamalar, videolar, sanal yağ lekesi ve iyot '
+                 'deneyi, yıldızlı test.',
+           'de': 'Lernseite für Ismail, Klasse 3, Thema Ernährung: kindgerechte Erklärungen, Videos, eine virtuelle Fettfleck- und '
+                 'Jodprobe und ein Quiz mit Sternen.',
+           'en': 'A study site for Ismail, grade 3, on nutrition: kid-friendly explanations, videos, a virtual grease spot and iodine '
+                 'test, and a quiz with stars.'},
+  'links': [({'tr': 'Aç', 'de': 'Öffnen', 'en': 'Open'}, 'https://beki-byte.github.io/sach-iso/')]},
+ {'name': 'The Dinner Society',
+  'img': 'img/dinner-society.webp',
+  'status': 'wip',
+  'tone': 'ink',
+  'type': {'tr': 'Yapay zekâ uygulaması', 'de': 'KI-App', 'en': 'AI app'},
+  'desc': {'tr': 'Yapay zekâyla eksiksiz, her şey dahil bir cinayet gizemi akşam yemeği planlayan uygulama: yazdırılabilir materyaller, '
+                 'menü, kıyafet fikirleri ve daha fazlası.',
+           'de': 'Eine App, die mit KI ein komplettes All-inclusive-Krimidinner plant: mit Sachen zum Ausdrucken, Menü, Outfit-Ideen und '
+                 'mehr.',
+           'en': 'An app that uses AI to plan a complete all-inclusive murder mystery dinner: printables, menu, outfit ideas and more.'}},
+ {'name': 'Mochi Town',
+  'img': 'img/mochi-town.webp',
+  'status': 'wip',
+  'tone': 'sky',
+  'type': {'tr': 'Dijital şehir', 'de': 'Digitale Stadt', 'en': 'Digital town'},
+  'desc': {'tr': 'Arkadaşlarınla buluşup birlikte ders çalışabildiğin dijital bir şehir. E-kitap bağlayıcısıyla kendi kitaplarını da orada '
+                 'okuyabilirsin.',
+           'de': 'Eine digitale Stadt, in der man sich mit Freunden trifft und zusammen lernt. Mit dem E-Book-Connector kann man dort auch '
+                 'seine eigenen Bücher lesen.',
+           'en': 'A digital town where you meet friends and study together. With the e-book connector, you can also read your own books '
+                 'there.'}},
+ {'name': 'Pflanzen-App',
+  'img': 'img/pflanzen.webp',
+  'status': 'beta',
+  'tone': 'ink',
+  'type': {'tr': 'Web uygulaması', 'de': 'Web-App', 'en': 'Web app'},
+  'desc': {'tr': 'Bitkiler için bir uygulama. Şu an beta aşamasında, yakında daha fazlası.',
+           'de': 'Eine App rund um Pflanzen. Gerade in der Beta-Phase, bald mehr dazu.',
+           'en': 'An app all about plants. Currently in beta, more soon.'}},
+ {'name': 'Lisan',
+  'status': 'private',
+  'tone': 'img',
+  'img': 'img/lisan.webp',
+  'type': {'tr': 'Uygulama', 'de': 'App', 'en': 'App'},
+  'desc': {'tr': 'Oyun gibi kelime öğrenme uygulaması: kelime öğren, para topla, kendi hayvanını ve odanı süsle. Öğrenme planı, mini '
+                 'oyunlar ve fotoğrafla tarama.',
+           'de': 'Vokabeln lernen wie im Spiel: Wörter lernen, Münzen sammeln, das eigene Tier und Zimmer gestalten. Mit Lernplan, '
+                 'Minispielen und Foto-Scan.',
+           'en': 'Learning vocabulary like a game: learn words, collect coins, decorate your own pet and room. With a study plan, mini '
+                 'games and photo scanning.'}},
+ {'name': 'Niko',
+  'img': 'img/niko.webp',
+  'status': 'private',
+  'tone': 'night',
+  'type': {'tr': 'Yapay zekâ · yerel', 'de': 'KI · lokal', 'en': 'AI · local'},
+  'desc': {'tr': 'Kendine has karakteri olan kişisel yapay zekâ arkadaşım. Tamamen kendi bilgisayarımda çalışıyor; sohbet ve sesli mod '
+                 'var.',
+           'de': 'Mein persönlicher KI-Begleiter mit eigenem Charakter. Läuft komplett lokal auf meinem Rechner, mit Chat- und '
+                 'Sprachmodus.',
+           'en': 'My personal AI companion with its own character. Runs entirely on my own computer, with chat and voice mode.'}}]
